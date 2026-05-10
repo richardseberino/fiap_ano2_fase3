@@ -79,7 +79,7 @@ b) Nesta tela será gerado um token para as integrações futuras. Armazene esse
 ### Etapa 4: Configurando Node-RED
 Algumas ações são necessárias no Node-REd:
 
-#### Configurando o recebimento do MQTT
+#### 4.1 - Configurando o recebimento do MQTT
 Para receber os dados dos sensores do ESP32 vamos precisar se conectar ao broker e ao tópico correto
 
 a) Acesse a URL do node-RED pela url http://localhost:1880
@@ -102,7 +102,7 @@ d) Nas configurações o Mqtt-in, agora deve aparecer seu servidor configurado s
 
 e) confirme a configuração clicando no botão "Done"
 
-#### Formatando a mensagem
+#### 4.2 - Formatando a mensagem
 Para que os dados que estamos coletando possam ser armazedos corretamente precisamos formata-los. 
 
 a) adicione um nó chamado "Function" na área do seu diagrama
@@ -128,7 +128,7 @@ return msg;
 ![Setup Fnction](./assets/nodered-function.png)
 
 
-#### Adicionando no node do InfluxDB:
+#### 4.3 - Adicionando no node do InfluxDB:
 Por padrão a instalação padrão do Node-RED não possui suporte ao influxdb, mas é fácil adicionar esta capacidade, pela própria interface do node-RED.
 
 a) Acesse o menu no topo direito e escolha a opção "Manage palette"
@@ -166,7 +166,7 @@ i) Na tela de configuração principal do nó. Garanta que seu servidor esta sel
 - Time Precision: Milliseconds (ms)
 ![Setup Node InfluxDB](./assets/nodered-influx-setup5.png)
 
-#### Configurando o Grafana
+#### 4.4 - Configurando o Grafana
 Para podermos acessar os dados de forma visual, vamos usar o Grafana. 
 
 a) acesse a url do Grafana com seu navegador: http://localhost:3000, as credencias padrão são "admin" para usuário e senha. 
