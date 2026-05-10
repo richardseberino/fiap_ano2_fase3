@@ -225,7 +225,11 @@ b) Clique duas vezes no sensor DHT022. Ajuste os valores de Humidity (que vale a
 ![Ajustando Oxigenação e Temperatura do corpo](./assets/ajuste-sensor1.png)
 
 c) Para ajustar os batimentos cardiacos clique duas vezes no diagrama no Potenciometro e ajuste os valores. 
-![AJustando Batimentos cardiacos](./assets/ajuste-sensor2.png)
+![Ajustando Batimentos cardiacos](./assets/ajuste-sensor2.png)
+
+d) O resutlado dos ajustes devem refletir no Dashboard do Grafana
+![Resultados on-line](./assets/grafana-run2.png)
+
 
 ## 📁 Estrutura de pastas
 
