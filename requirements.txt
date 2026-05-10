@@ -1,0 +1,14 @@
+0oSkm4HfouLIFQIS90tQoooeVrf2wTqbD0cz42O5iKc_MSCSdwSipUQMbRG6-UEu2zcWivt8iGjpddMzNZ3WaQ==
+
+// Exemplo de como preparar a mensagem
+msg.payload = {
+    bpm: msg.payload.bpm,
+    temperatura: msg.payload.temp,
+    oxigenacao: msg.payload.spo2
+};
+
+// Tags ajudam a filtrar os dados depois no Grafana
+msg.tags = {
+    paciente_id: "paciente_01",
+    setor: "UTI_02"
+};
