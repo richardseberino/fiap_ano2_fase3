@@ -32,8 +32,10 @@ Neste projeto estamos aplicando os conceitos de:
 - Fog Computing: os dados são enviados para um broker MQTT local, próximo ao sensor que é coletado via node-Red e enviado para a nuvem para armazenamento e processamento
 - Cloud Computing: o Node-Red esta enviao os dados coletados para um banco de dados serial na nuvem onde os dados são armazenados em grandes quanrtidade e por muito tempo para análises, e exibidos em gráficos. 
 
-Segue o link do video demonstrando as duas entregas funcionando!
-<a href="https://www.youtube.com/watch?v=fnNdVI6H_CM"><img src="assets/youtube.png"></a>
+PS: Aqui usamos um Grafana e um InxfluxDB rodando via container / Docker para simular um provedor de Cloud. 
+
+Segue o link do video demonstrando o projeto funcionando!
+<a href="https://www.youtube.com/watch?v=h8PI2iubEm8"><img src="assets/youtube.png"></a>
 
 ## Requisitos: Preparando a infraestrutura
 Para rodar este código você vai precisar:
